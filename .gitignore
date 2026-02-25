@@ -1,0 +1,9 @@
+# Ignorar arquivos PDF de teste
+*.pdf
+# Ignorar o resumo gerado
+resumo_completo.txt
+# Ignorar a pasta do ambiente virtual
+.venv/
+__pycache__/
+# Ignorar bancos de dados locais
+db_agente_fiscal/
