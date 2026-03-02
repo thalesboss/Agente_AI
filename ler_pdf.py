@@ -10,7 +10,7 @@ def extrair_texto_pdf(caminho_pdf):
     doc.close()
     return texto_completo
 
-caminho = "Fundamentos de Software e Gerenciamento de Projetos.pdf"
+caminho = "Banco de Dados ADS_Conhecimentos.pdf"
 try:
     conteudo = extrair_texto_pdf(caminho)
     print(f"--- Texto extraído com sucesso! ({len(conteudo)})")

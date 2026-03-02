@@ -1,7 +1,9 @@
 # Ignorar arquivos PDF de teste
 *.pdf
+# Ignorar arquivos PowerPoint de teste
+*.pptx
 # Ignorar o resumo gerado
-resumo_completo.txt
+resumo*.txt
 # Ignorar a pasta do ambiente virtual
 .venv/
 __pycache__/
